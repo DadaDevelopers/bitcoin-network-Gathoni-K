@@ -1,0 +1,68 @@
+Receiving address: bcrt1q6mverazmwdwkqcrwpu07xmq3la8ren3hxwrzfg
+Transaction ID: e4a2b86ce72c978b044b6cd1eafc8b57d570ed3d326e59a26e73decf8adbe741
+{
+  "loaded": true,
+  "size": 1,
+  "bytes": 141,
+  "usage": 1200,
+  "total_fee": 0.00000141,
+  "maxmempool": 300000000,
+  "mempoolminfee": 0.00000100,
+  "minrelaytxfee": 0.00000100,
+  "incrementalrelayfee": 0.00000100,
+  "unbroadcastcount": 1,
+  "fullrbf": true,
+  "permitbaremultisig": true,
+  "maxdatacarriersize": 100000
+}
+[
+  "e4a2b86ce72c978b044b6cd1eafc8b57d570ed3d326e59a26e73decf8adbe741"
+]
+[
+  "129766feac0360cf98f9a8cb9416f5ee6e7cac7006fb390068f5f965532c168c"
+]
+{
+  "amount": 0.00000000,
+  "fee": -0.00000141,
+  "confirmations": 1,
+  "blockhash": "129766feac0360cf98f9a8cb9416f5ee6e7cac7006fb390068f5f965532c168c",
+  "blockheight": 304,
+  "blockindex": 1,
+  "blocktime": 1788363745,
+  "txid": "e4a2b86ce72c978b044b6cd1eafc8b57d570ed3d326e59a26e73decf8adbe741",
+  "wtxid": "fc117a979c6b6ba996a8e687e90be5317c5f473d8ced023e3c5d4e407690208f",
+  "walletconflicts": [
+  ],
+  "mempoolconflicts": [
+  ],
+  "time": 1788363723,
+  "timereceived": 1788363723,
+  "bip125-replaceable": "no",
+  "details": [
+    {
+      "address": "bcrt1q6mverazmwdwkqcrwpu07xmq3la8ren3hxwrzfg",
+      "category": "send",
+      "amount": -5.00000000,
+      "label": "",
+      "vout": 1,
+      "fee": -0.00000141,
+      "abandoned": false
+    },
+    {
+      "address": "bcrt1q6mverazmwdwkqcrwpu07xmq3la8ren3hxwrzfg",
+      "parent_descs": [
+        "wpkh([bd2624e4/84h/1h/0h]tpubDDPLubxmsy8DGTcdzijRG8ftbwv6auRFpNDp8HWboHEB3ht527p82zJevMa4L69WZfgb8PAHydsTgqhHwt8uQZN3MpEPnkhHs8ftq5nS27U/0/*)#ykazrphe"
+      ],
+      "category": "receive",
+      "amount": 5.00000000,
+      "label": "",
+      "vout": 1,
+      "abandoned": false
+    }
+  ],
+  "hex": "0200000000010161ffe27daefcb71e6120effbc2a5b88285ced154daa83b9c021132935cfc14cd0000000000fdffffff027393357700000000160014f826df29218ec4690275abb772846d5faf01bf960065cd1d00000000160014d6d991f45b735d60606e0f1fe36c11ff4e3cce370247304402202213a913c91ddd03a4fb2e2334783c568e353c6b19ed3be2aa9f6095d0b426420220201738904bffb5a19c16fac71536f4c79b88ae689c523d1b136cf9d2ee492d700121027e19f58694e63faa2daf3abbefa5afb213cf5f0a5530d8ad9fed402bad6b80dc2f010000",
+  "lastprocessedblock": {
+    "hash": "129766feac0360cf98f9a8cb9416f5ee6e7cac7006fb390068f5f965532c168c",
+    "height": 304
+  }
+}

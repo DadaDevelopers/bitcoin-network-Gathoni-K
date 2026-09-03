@@ -1,0 +1,24 @@
+$ mkdir -p ~/bitcoin-node2
+$ bitcoind -regtest -datadir=$HOME/bitcoin-node2 -port=18445 -rpcport=18446 -daemon
+Bitcoin Core starting
+
+ERROR ENCOUNTERED:
+Node2 repeatedly failed to start with "Unable to bind to 127.0.0.1:<rpcport> on this computer.
+Bitcoin Core is probably already running." This occurred across three different port
+combinations (18445/18446, then retried with explicit -bind/-rpcbind, then 19000/19001),
+ruling out a simple port-collision with node1. Debug log analysis showed RPC binding
+succeeding on the chosen port, immediately followed by a second, failing bind attempt
+to the same port number for the P2P listener -- indicating an internal port-reuse
+conflict in this Bitcoin Core v30 build/environment rather than a genuine port clash
+with another process (confirmed via `ss -tlnp`, which showed no other process holding
+the port beforehand).
+
+RESOLUTION: Unable to resolve within the environment; proceeded with Labs 3+ using a
+single node (node1), since those labs do not require a second peer.
+
+KEY INSIGHT: Even a single regtest node fully exercises mempool behavior, block
+validation, and RPC interaction. Multi-node propagation testing would additionally
+require confirming compatible listen/bind configuration across build environments --
+in a normal setup (separate machines, or containers with isolated network namespaces)
+this exact port-reuse issue would not occur, since each node's OS-level socket space
+is independent.

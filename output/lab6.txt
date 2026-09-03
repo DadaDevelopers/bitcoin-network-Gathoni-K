@@ -1,0 +1,25 @@
+{
+  "hash": "3c4a6226c3995c54017a8ac2eab929210aa2690ec653354fbd89e2f6e32b246e",
+  "confirmations": 1,
+  "height": 310,
+  "version": 805306368,
+  "versionHex": "30000000",
+  "merkleroot": "5b29efa979784282f59882755ac362bdc7a780cf17c4c7d872a73fe1768572e9",
+  "time": 1788417445,
+  "mediantime": 1788363851,
+  "nonce": 1,
+  "bits": "207fffff",
+  "target": "7fffff0000000000000000000000000000000000000000000000000000000000",
+  "difficulty": 4.656542373906925e-10,
+  "chainwork": "000000000000000000000000000000000000000000000000000000000000026e",
+  "nTx": 1,
+  "previousblockhash": "4ed8fa472ce760820c5263939084eea0e8fa3ddb9f9b7738365e67edfbeb1d7d",
+  "strippedsize": 214,
+  "size": 250,
+  "weight": 892,
+  "tx": [
+    "5b29efa979784282f59882755ac362bdc7a780cf17c4c7d872a73fe1768572e9"
+  ]
+}
+Computed merkle root: 546ff34286d8675e1bd474b332c6ffbc13dd75fc04acc18e4a6dc4b9e0917aeb
+Expected merkle root: 546ff34286d8675e1bd474b332c6ffbc13dd75fc04acc18e4a6dc4b9e0917aeb

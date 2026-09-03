@@ -1,0 +1,4 @@
+Bloom filter created with capacity=1000, error_rate=0.001
+Added txid: acda3a8515736081dd53a5185fe2f220822fd964b937673466015a34f882f265
+Filter contains added txid: True
+Filter contains unrelated txid: False

@@ -1,0 +1,4 @@
+2026-09-03T06:36:48Z [net] sending sendcmpct (9 bytes) peer=0
+2026-09-03T06:36:48Z [net] received: sendcmpct (9 bytes) peer=0
+2026-09-03T06:36:48Z [net] sending sendcmpct (9 bytes) peer=0
+2026-09-03T06:36:48Z [net] received: sendcmpct (9 bytes) peer=0
